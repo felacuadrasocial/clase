@@ -3,11 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Masterclass Gratuita: De Crear Contenido a Crear Marca · Fe Lacuadra</title>
+<title>Liveclass Gratuita · Vendé tus servicios desde tu propia firma en orgánico · Fe Lacuadra</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<style type="text/css">@import url("https://assets.mlcdn.com/fonts.css?version=1795166");</style>
 <style>
   :root {
     --magenta: #BA4D99;
@@ -26,17 +25,44 @@
     padding: 0;
   }
 
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
     background-color: var(--crema);
     color: var(--marron);
     font-family: var(--sans);
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
   }
 
-  /* Barra superior minimalista */
+  /* BARRA SUPERIOR DE URGENCIA / FECHA */
+  .top-announcement {
+    background-color: var(--marron);
+    color: var(--crema);
+    text-align: center;
+    padding: 11px 16px;
+    font-size: 12.5px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+    border-bottom: 2px solid var(--magenta);
+  }
+
+  .top-announcement span.accent {
+    color: var(--oliva);
+  }
+
+  .top-announcement span.star {
+    color: var(--rosa-claro);
+    margin: 0 8px;
+  }
+
+  /* Navegación minimalista (alta conversión) */
   header.nav {
-    max-width: 1100px;
+    max-width: 1140px;
     margin: 0 auto;
     padding: 24px 24px;
     display: flex;
@@ -50,6 +76,7 @@
     font-size: 32px;
     color: var(--marron);
     text-decoration: none;
+    letter-spacing: -0.3px;
   }
 
   .logo em {
@@ -57,31 +84,33 @@
     font-style: italic;
   }
 
-  .nav-tag {
-    font-size: 11px;
+  .nav-cta {
+    text-decoration: none;
+    font-size: 12.5px;
     font-weight: 700;
-    letter-spacing: 1.8px;
+    letter-spacing: 1px;
     text-transform: uppercase;
-    background-color: var(--marron);
-    color: var(--oliva);
-    padding: 7px 14px;
+    background-color: var(--magenta);
+    color: var(--crema);
+    padding: 11px 22px;
     border-radius: 999px;
+    transition: background-color 0.25s ease, transform 0.25s ease;
   }
 
-  /* Contenedor principal */
+  .nav-cta:hover {
+    background-color: var(--marron);
+    transform: translateY(-2px);
+  }
+
+  /* Contenedores generales */
   .container {
-    max-width: 1100px;
+    max-width: 1140px;
     margin: 0 auto;
     padding: 0 24px;
   }
 
-  /* Hero de conversión en 2 columnas */
-  .optin-hero {
-    padding: 56px 0 80px;
-    display: grid;
-    grid-template-columns: 1.1fr 0.9fr;
-    gap: 56px;
-    align-items: center;
+  section {
+    padding: 88px 0;
   }
 
   .kicker {
@@ -94,402 +123,1001 @@
     margin-bottom: 14px;
   }
 
-  h1 {
+  h1, h2, h3 {
     font-family: var(--serif);
     font-weight: normal;
-    font-size: clamp(46px, 5.6vw, 72px);
-    line-height: 1.04;
+    line-height: 1.05;
+  }
+
+  h1 {
+    font-size: clamp(44px, 5.4vw, 72px);
     margin-bottom: 20px;
   }
 
-  h1 em {
+  h2 {
+    font-size: clamp(36px, 4.4vw, 56px);
+    margin-bottom: 22px;
+  }
+
+  h1 em, h2 em, h3 em {
     color: var(--magenta);
     font-style: italic;
   }
 
-  .lead {
-    font-size: 18.5px;
+  p.lead {
+    font-size: clamp(18px, 1.45vw, 20.5px);
     line-height: 1.62;
-    margin-bottom: 28px;
-    opacity: 0.92;
+    opacity: 0.94;
   }
 
-  .bullets {
-    list-style: none;
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-    padding-top: 24px;
-    border-top: 1px solid rgba(84, 48, 28, 0.16);
+  /* Botones */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: var(--magenta);
+    color: var(--crema);
+    text-decoration: none;
+    padding: 19px 36px;
+    border-radius: 999px;
+    font-family: var(--sans);
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease, box-shadow 0.25s ease;
+    border: 1.5px solid var(--marron);
+    box-shadow: 5px 5px 0px var(--marron);
+    cursor: pointer;
   }
 
-  .bullets li {
-    padding-left: 26px;
-    position: relative;
-    font-size: 15.5px;
-    line-height: 1.5;
+  .btn:hover {
+    background-color: var(--marron);
+    color: var(--crema);
+    transform: translate(-2px, -2px);
+    box-shadow: 8px 8px 0px var(--oliva);
   }
 
-  .bullets li::before {
-    content: "★";
-    position: absolute;
-    left: 0;
-    color: var(--magenta);
+  .btn .arrow {
+    display: inline-block;
+    transition: transform 0.25s ease;
+  }
+
+  .btn:hover .arrow {
+    transform: translateX(5px);
+  }
+
+  .cta-microcopy {
+    display: block;
+    margin-top: 10px;
     font-size: 13px;
-    top: 2px;
+    opacity: 0.82;
   }
 
-  /* Tarjeta contenedora del formulario */
-  .form-card {
+  /* HERO DE LIVECLASS */
+  .hero {
+    padding: 48px 0 84px;
+    display: grid;
+    grid-template-columns: 1.18fr 0.82fr;
+    gap: 56px;
+    align-items: center;
+  }
+
+  .live-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    background-color: var(--rosa-claro);
+    color: var(--marron);
+    border: 1.5px solid var(--marron);
+    padding: 7px 16px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+  }
+
+  .pulse-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: var(--magenta);
+    display: inline-block;
+    animation: pulseDot 2s infinite ease-in-out;
+  }
+
+  .hero-method-tag {
+    font-size: clamp(18px, 1.7vw, 22px);
+    color: var(--marron);
     background-color: #FFFFFF;
     border: 1.5px solid var(--marron);
-    border-radius: 20px;
-    padding: 36px 32px;
-    box-shadow: 12px 12px 0px var(--marron);
+    border-left: 5px solid var(--magenta);
+    padding: 12px 18px;
+    border-radius: 0 12px 12px 0;
+    margin-bottom: 20px;
+    display: inline-block;
   }
 
-  .form-card-badge {
-    display: inline-block;
+  /* Caja de detalles de evento (Fecha / Hora / Lugar) */
+  .event-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 28px 0 32px;
+  }
+
+  .meta-box {
+    background-color: #FFFFFF;
+    border: 1.5px solid var(--marron);
+    border-radius: 14px;
+    padding: 14px 16px;
+  }
+
+  .meta-label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--magenta);
+    margin-bottom: 3px;
+  }
+
+  .meta-value {
+    font-family: var(--serif);
+    font-size: 23px;
+    line-height: 1.1;
+    color: var(--marron);
+  }
+
+  .hero-photo {
+    position: relative;
+  }
+
+  .hero-photo img {
+    width: 100%;
+    max-width: 430px;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    object-position: 35% top;
+    border-radius: 14px;
+    display: block;
+    margin-left: auto;
+    border: 1.5px solid var(--marron);
+    box-shadow: 14px 14px 0px var(--marron);
+  }
+
+  .hero-photo-badge {
+    position: absolute;
+    bottom: -16px;
+    left: 16px;
     background-color: var(--oliva);
     color: var(--marron);
+    border: 1.5px solid var(--marron);
+    border-radius: 14px;
+    padding: 12px 18px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: 5px 5px 0px var(--marron);
+  }
+
+  /* CINTA CONTINUA */
+  .ticker-ribbon {
+    background-color: var(--rosa-claro);
+    color: var(--marron);
+    border-top: 1.5px solid var(--marron);
+    border-bottom: 1.5px solid var(--marron);
+    padding: 14px 0;
+    overflow: hidden;
+    display: flex;
+    user-select: none;
+  }
+
+  .ticker-track {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 28px;
+    padding-right: 28px;
+    min-width: 100%;
+    animation: marqueeScroll 30s linear infinite;
+  }
+
+  .ticker-item {
+    font-family: var(--serif);
+    font-size: 24px;
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  .ticker-item em {
+    color: var(--magenta);
+    font-style: italic;
+  }
+
+  .ticker-sep {
+    color: var(--magenta);
+    font-size: 13px;
+  }
+
+  /* Fondos de sección */
+  .bg-marron {
+    background-color: var(--marron);
+    color: var(--crema);
+  }
+
+  .bg-marron .kicker {
+    color: var(--oliva);
+  }
+
+  .bg-marron h2 em {
+    color: var(--rosa-claro);
+  }
+
+  .bg-rosa {
+    background-color: var(--rosa-claro);
+    color: var(--marron);
+    border-top: 1.5px solid var(--marron);
+    border-bottom: 1.5px solid var(--marron);
+  }
+
+  .bg-oliva {
+    background-color: var(--oliva);
+    color: var(--marron);
+    border-top: 1.5px solid var(--marron);
+    border-bottom: 1.5px solid var(--marron);
+  }
+
+  .bg-fucsia {
+    background-color: var(--magenta);
+    color: var(--crema);
+    border-top: 1.5px solid var(--marron);
+    border-bottom: 1.5px solid var(--marron);
+  }
+
+  /* BLOQUE DE RESULTADOS CONCRETOS (Enfoque resultados) */
+  .results-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 40px;
+  }
+
+  .result-card {
+    background-color: var(--crema);
+    color: var(--marron);
+    border: 1.5px solid var(--marron);
+    border-radius: 18px;
+    padding: 32px 28px;
+    box-shadow: 7px 7px 0px var(--oliva);
+    transition: transform 0.28s ease;
+  }
+
+  .result-card:hover {
+    transform: translateY(-5px);
+  }
+
+  .result-tag {
+    display: inline-block;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 1.5px;
     text-transform: uppercase;
+    background-color: var(--rosa-claro);
+    color: var(--marron);
     padding: 5px 12px;
     border-radius: 999px;
     margin-bottom: 14px;
   }
 
-  /* ESTILOS DE MAILERLITE ADAPTADOS A TU BRANDING */
-  .ml-form-embedSubmitLoad {
-    display: inline-block;
-    width: 20px;
-    height: 20px;
-  }
-  .sr-only {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0,0,0,0);
-    border: 0;
-  }
-  .ml-form-embedSubmitLoad:after {
-    content: " ";
-    display: block;
-    width: 11px;
-    height: 11px;
-    margin: 1px;
-    border-radius: 50%;
-    border: 4px solid #fff;
-    border-color: #ffffff #ffffff #ffffff transparent;
-    animation: ml-form-embedSubmitLoad 1.2s linear infinite;
-  }
-  @keyframes ml-form-embedSubmitLoad {
-    0% { transform: rotate(0deg); }
-    100% { transform: rotate(360deg); }
+  .result-card h3 {
+    font-size: 30px;
+    margin-bottom: 12px;
   }
 
-  #mlb2-47739544.ml-form-embedContainer {
-    box-sizing: border-box;
-    width: 100% !important;
-    margin: 0 auto;
+  .result-card p {
+    font-size: 15.5px;
+    line-height: 1.62;
+    opacity: 0.92;
   }
 
-  #mlb2-47739544.ml-form-embedContainer .ml-form-embedWrapper {
-    background-color: transparent !important;
-    border: none !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    display: block !important;
+  /* QUÉ VAS A DESTRABAR EN VIVO (Agenda / Temario) */
+  .agenda-list {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
   }
 
-  #mlb2-47739544.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedBody,
-  #mlb2-47739544.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody {
-    padding: 0 !important;
-  }
-
-  #mlb2-47739544.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedContent,
-  #mlb2-47739544.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent {
-    text-align: left !important;
-    margin: 0 0 22px 0 !important;
-  }
-
-  #mlb2-47739544.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedContent h4,
-  #mlb2-47739544.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent h4 {
-    color: var(--marron) !important;
-    font-family: var(--serif) !important;
-    font-size: 34px !important;
-    font-weight: 400 !important;
-    line-height: 1.1 !important;
-    margin: 0 0 8px 0 !important;
-    text-align: left !important;
-  }
-
-  #mlb2-47739544.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedContent p,
-  #mlb2-47739544.ml-form-embedContainer .ml-form-embedWrapper .ml-form-successBody .ml-form-successContent p {
-    color: var(--marron) !important;
-    font-family: var(--sans) !important;
-    font-size: 15px !important;
-    line-height: 1.55 !important;
-    opacity: 0.88;
-    margin: 0 0 8px 0 !important;
-  }
-
-  #mlb2-47739544.ml-form-embedContainer .ml-form-embedWrapper .ml-form-fieldRow {
-    margin: 0 0 14px 0 !important;
-    width: 100%;
-  }
-
-  #mlb2-47739544.ml-form-embedContainer .ml-form-embedWrapper .ml-form-fieldRow input {
-    background-color: var(--crema) !important;
-    color: var(--marron) !important;
-    border: 1.5px solid rgba(84, 48, 28, 0.3) !important;
-    border-radius: 10px !important;
-    font-family: var(--sans) !important;
-    font-size: 15px !important;
-    padding: 14px 16px !important;
-    width: 100% !important;
-    outline: none !important;
-    transition: border-color 0.2s ease;
-  }
-
-  #mlb2-47739544.ml-form-embedContainer .ml-form-embedWrapper .ml-form-fieldRow input:focus {
-    border-color: var(--magenta) !important;
-  }
-
-  #mlb2-47739544.ml-form-embedContainer .ml-form-embedWrapper .ml-form-fieldRow input::placeholder {
-    color: rgba(84, 48, 28, 0.55) !important;
-  }
-
-  #mlb2-47739544.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedSubmit {
-    margin: 8px 0 0 0 !important;
-    width: 100%;
-  }
-
-  #mlb2-47739544.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedSubmit button {
-    background-color: var(--magenta) !important;
-    border: none !important;
-    border-radius: 999px !important;
-    color: var(--crema) !important;
-    cursor: pointer !important;
-    font-family: var(--sans) !important;
-    font-size: 14px !important;
-    font-weight: 700 !important;
-    letter-spacing: 1px !important;
-    text-transform: uppercase !important;
-    padding: 16px 24px !important;
-    width: 100% !important;
-    transition: background-color 0.2s ease, transform 0.2s ease !important;
-  }
-
-  #mlb2-47739544.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedSubmit button:hover {
-    background-color: var(--marron) !important;
-    transform: translateY(-2px);
-  }
-
-  #mlb2-47739544.ml-form-embedContainer .ml-form-embedWrapper .ml-form-embedSubmit button.loading {
-    display: none;
-  }
-
-  .ml-error input {
-    border-color: #c92a2a !important;
-  }
-
-  .form-privacy-note {
-    font-size: 12px;
-    opacity: 0.68;
-    margin-top: 14px;
-    text-align: center;
-  }
-
-  /* Franja inferior con mini bio de Fe */
-  .author-strip {
-    background-color: var(--marron);
-    color: var(--crema);
-    padding: 56px 24px;
-  }
-
-  .author-inner {
-    max-width: 900px;
-    margin: 0 auto;
+  .agenda-item {
+    background-color: #FFFFFF;
+    border: 1.5px solid var(--marron);
+    border-radius: 18px;
+    padding: 30px 32px;
     display: grid;
-    grid-template-columns: 140px 1fr;
-    gap: 32px;
-    align-items: center;
+    grid-template-columns: 110px 1fr;
+    gap: 24px;
+    align-items: start;
+    box-shadow: 6px 6px 0px var(--marron);
+    transition: transform 0.25s ease;
   }
 
-  .author-inner img {
-    width: 140px;
-    height: 140px;
-    border-radius: 50%;
-    object-fit: cover;
-    object-position: center top;
-    border: 2px solid var(--oliva);
+  .agenda-item:hover {
+    transform: translate(-3px, -3px);
   }
 
-  .author-inner h2 {
+  .agenda-num {
     font-family: var(--serif);
-    font-weight: normal;
-    font-size: 32px;
+    font-style: italic;
+    font-size: 34px;
+    color: var(--magenta);
+    line-height: 1;
+  }
+
+  .agenda-content h3 {
+    font-size: 30px;
     margin-bottom: 8px;
   }
 
-  .author-inner h2 em {
+  .agenda-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    opacity: 0.92;
+  }
+
+  /* PARA QUIÉN ES (Identificación directa) */
+  .two-cols {
+    display: grid;
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: 56px;
+    align-items: start;
+  }
+
+  .star-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .star-list li {
+    background-color: #FFFFFF;
+    border: 1.5px solid var(--marron);
+    border-radius: 14px;
+    padding: 18px 20px 18px 46px;
+    position: relative;
+    font-size: 16px;
+    line-height: 1.55;
+  }
+
+  .star-list li::before {
+    content: "★";
+    position: absolute;
+    left: 18px;
+    top: 19px;
+    color: var(--magenta);
+    font-size: 15px;
+  }
+
+  /* TESTIMONIOS CON ENFOQUE DE RESULTADOS */
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    margin-top: 40px;
+  }
+
+  .testimonial-card {
+    background-color: #FFFFFF;
+    border: 1.5px solid var(--marron);
+    border-radius: 18px;
+    padding: 34px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 22px;
+    box-shadow: 7px 7px 0px var(--marron);
+  }
+
+  .testimonial-card.solido-marron {
+    background-color: var(--marron);
+    color: var(--crema);
+    box-shadow: 7px 7px 0px var(--oliva);
+  }
+
+  .testimonial-card.solido-azul {
+    background-color: var(--azul);
+    color: var(--marron);
+  }
+
+  .result-pill {
+    display: inline-block;
+    background-color: var(--oliva);
+    color: var(--marron);
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+    border: 1px solid var(--marron);
+  }
+
+  .testimonial-text {
+    font-size: 15.8px;
+    line-height: 1.65;
+  }
+
+  .testimonial-author {
+    padding-top: 16px;
+    border-top: 1px solid rgba(84, 48, 28, 0.18);
+  }
+
+  .solido-marron .testimonial-author {
+    border-top-color: rgba(250, 245, 237, 0.22);
+  }
+
+  .testimonial-name {
+    font-family: var(--serif);
+    font-size: 25px;
+    display: block;
+    line-height: 1.15;
+  }
+
+  .testimonial-origin {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--magenta);
+    display: block;
+    margin-top: 4px;
+  }
+
+  .solido-marron .testimonial-origin {
+    color: var(--rosa-claro);
+  }
+
+  .solido-azul .testimonial-origin {
+    color: var(--marron);
+    opacity: 0.85;
+  }
+
+  /* TARJETA FINAL DE REGISTRO WHATSAPP */
+  .register-card {
+    max-width: 820px;
+    margin: 0 auto;
+    background-color: var(--crema);
+    color: var(--marron);
+    border: 2px solid var(--marron);
+    border-radius: 24px;
+    padding: 52px 44px;
+    text-align: center;
+    box-shadow: 14px 14px 0px var(--marron);
+  }
+
+  .register-details {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 24px 0 32px;
+  }
+
+  .register-chip {
+    background-color: var(--rosa-claro);
+    border: 1.5px solid var(--marron);
+    border-radius: 999px;
+    padding: 8px 18px;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .steps-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 34px;
+    padding-top: 28px;
+    border-top: 1px solid rgba(84, 48, 28, 0.18);
+    text-align: left;
+  }
+
+  .step-mini-item strong {
+    display: block;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 22px;
+    color: var(--magenta);
+    margin-bottom: 4px;
+  }
+
+  .step-mini-item span {
+    font-size: 14px;
+    line-height: 1.45;
+    opacity: 0.9;
+  }
+
+  /* SOBRE FE */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 0.82fr 1.18fr;
+    gap: 52px;
+    align-items: center;
+  }
+
+  .about-grid img {
+    width: 100%;
+    border-radius: 14px;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center top;
+    border: 1.5px solid var(--marron);
+    box-shadow: 12px 12px 0px var(--oliva);
+  }
+
+  /* FOOTER */
+  footer.site-footer {
+    background-color: var(--marron);
+    color: var(--crema);
+    padding: 48px 24px 36px;
+    text-align: center;
+    border-top: 4px solid var(--magenta);
+  }
+
+  .footer-logo {
+    font-family: var(--serif);
+    font-size: 36px;
+    color: var(--crema);
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 10px;
+  }
+
+  .footer-logo em {
     color: var(--oliva);
     font-style: italic;
   }
 
-  .author-inner p {
-    font-size: 15.5px;
-    line-height: 1.6;
-    opacity: 0.9;
+  .footer-copy {
+    font-size: 13.5px;
+    opacity: 0.78;
+    margin-bottom: 22px;
   }
 
-  footer {
-    background-color: var(--marron);
-    color: var(--crema);
-    text-align: center;
-    padding: 20px 24px 36px;
-    font-size: 12.5px;
-    opacity: 0.72;
-    border-top: 1px solid rgba(250, 245, 237, 0.14);
+  .fela-credit-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background-color: var(--crema);
+    color: var(--marron);
+    border: 1.5px solid #E7DADF;
+    border-radius: 999px;
+    padding: 8px 18px;
+    font-family: var(--sans);
+    font-size: 13.5px;
+    font-weight: 500;
+    line-height: 1.2;
+    text-decoration: none;
   }
 
-  @media (max-width: 840px) {
-    .optin-hero {
+  .fela-credit-heart {
+    color: var(--magenta);
+    font-size: 13px;
+  }
+
+  .fela-credit-brand {
+    color: var(--magenta);
+    font-weight: 700;
+  }
+
+  /* REVELADO AL SCROLL */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  @keyframes marqueeScroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+  }
+
+  @keyframes pulseDot {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.45); opacity: 0.6; }
+  }
+
+  @media (max-width: 860px) {
+    .hero, .results-grid, .two-cols, .testimonials-grid, .about-grid, .steps-mini {
       grid-template-columns: 1fr;
-      gap: 40px;
-      padding: 36px 0 60px;
+      gap: 28px;
     }
-    .form-card {
-      padding: 28px 22px;
-      box-shadow: 8px 8px 0px var(--marron);
-    }
-    .author-inner {
+    .event-meta-grid {
       grid-template-columns: 1fr;
-      text-align: center;
     }
-    .author-inner img {
+    .agenda-item {
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    .hero-photo img {
       margin: 0 auto;
+    }
+    .register-card {
+      padding: 36px 22px;
     }
   }
 </style>
 </head>
 <body>
 
-  <!-- Header -->
+  <!-- BARRA SUPERIOR DE FECHA -->
+  <div class="top-announcement">
+    Liveclass Gratuita en Vivo <span class="star">★</span> <span class="accent">22 de Diciembre · 18:00 hs</span> <span class="star">★</span> Modalidad Online
+  </div>
+
+  <!-- Navegación -->
   <header class="nav">
-    <a href="https://www.instagram.com/fe.lacuadra/" target="_blank" rel="noopener" class="logo">Fe <em>Lacuadra</em></a>
-    <span class="nav-tag">Acceso Gratuito · Clase + Workbook</span>
+    <a href="https://felacuadra.com" class="logo">Fe <em>Lacuadra</em></a>
+    <a href="https://chat.whatsapp.com/EaREV5osWoq6ibkRXaUJSr?s=cl&p=i&iam=2" target="_blank" rel="noopener" class="nav-cta">Entrar al grupo VIP</a>
   </header>
 
-  <!-- Hero con formulario integrado -->
-  <main class="container">
-    <div class="optin-hero">
+  <!-- HERO DE ALTA CONVERSIÓN -->
+  <div class="container">
+    <div class="hero">
       <div>
-        <span class="kicker">Masterclass para creadoras multifacéticas</span>
-        <h1>De crear contenido a construir una <em>marca personal</em></h1>
+        <div class="live-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Liveclass Gratuita · Cupos en sala</span>
+        </div>
+
+        <div class="hero-method-tag">
+          𝑳𝒂 𝑭𝒊𝒓𝒎𝒂 𝑻𝒉𝒆 𝑴𝒆𝒕𝒉𝒐𝒅: Tu visión en una marca que convierte.
+        </div>
+
+        <h1>Vendé tus servicios desde tu <em>propia firma</em> en orgánico</h1>
+
         <p class="lead">
-          Descubrí cómo ordenar tus distintas facetas, alinear tus puntos de contacto y dejar de publicar por inercia para empezar a atraer oportunidades reales con tu trabajo.
+          La clase en vivo donde te muestro cómo conectar tu identidad, tu comunicación y tu oferta para dejar de depender de likes sueltos y empezar a <strong>atraer clientes que confían y contratan tus servicios</strong>.
         </p>
 
-        <ul class="bullets">
-          <li><strong>La diferencia real:</strong> Por qué publicar todos los días sin tesis de marca agota y cómo construir un universo propio con criterio editorial.</li>
-          <li><strong>Integrar sin recortarte:</strong> Cómo unir tus distintos intereses y talentos bajo una misma firma clara y deseada.</li>
-          <li><strong>Workbook descargable incluido:</strong> Accedé al cuaderno de ejercicios en nuestro canal para bajar cada concepto a tu propio proyecto.</li>
-        </ul>
+        <div class="event-meta-grid">
+          <div class="meta-box">
+            <span class="meta-label">Fecha</span>
+            <span class="meta-value">22 de Diciembre</span>
+          </div>
+          <div class="meta-box">
+            <span class="meta-label">Horario</span>
+            <span class="meta-value">18:00 hs</span>
+          </div>
+          <div class="meta-box">
+            <span class="meta-label">Acceso</span>
+            <span class="meta-value">100% Online</span>
+          </div>
+        </div>
+
+        <div>
+          <a href="https://chat.whatsapp.com/EaREV5osWoq6ibkRXaUJSr?s=cl&p=i&iam=2" target="_blank" rel="noopener" class="btn">
+            Unirme gratis al grupo de WhatsApp <span class="arrow">→</span>
+          </a>
+          <span class="cta-microcopy">★ El enlace de acceso a la sala en vivo se envía exclusivamente por el grupo privado.</span>
+        </div>
       </div>
 
-      <!-- Formulario MailerLite -->
-      <div class="form-card">
-        <span class="form-card-badge">Envío inmediato por correo</span>
-
-        <div id="mlb2-47739544" class="ml-form-embedContainer ml-subscribe-form ml-subscribe-form-47739544">
-          <div class="ml-form-align-center">
-            <div class="ml-form-embedWrapper embedForm">
-              <div class="ml-form-embedBody ml-form-embedBodyDefault row-form">
-
-                <div class="ml-form-embedContent">
-                  <h4>De Crear Contenido a Crear Marca</h4>
-                  <p>Dejame tu nombre y correo para recibir el link de la masterclass y el acceso al workbook.</p>
-                </div>
-
-                <form class="ml-block-form" action="https://assets.mailerlite.com/jsonp/2744329/forms/202598980680418748/subscribe" data-code="" method="post" target="_blank">
-                  <div class="ml-form-formContent">
-                    <div class="ml-form-fieldRow">
-                      <div class="ml-field-group ml-field-name">
-                        <input aria-label="name" type="text" class="form-control" name="fields[name]" placeholder="Tu nombre" autocomplete="given-name">
-                      </div>
-                    </div>
-                    <div class="ml-form-fieldRow ml-last-item">
-                      <div class="ml-field-group ml-field-email ml-validate-email ml-validate-required">
-                        <input aria-label="email" aria-required="true" type="email" class="form-control" name="fields[email]" placeholder="Tu mejor email" autocomplete="email">
-                      </div>
-                    </div>
-                  </div>
-
-                  <input type="hidden" name="ml-submit" value="1">
-                  <div class="ml-form-embedSubmit">
-                    <button type="submit" class="primary">Quiero ver la clase →</button>
-                    <button disabled="disabled" style="display: none;" type="button" class="loading">
-                      <div class="ml-form-embedSubmitLoad"></div>
-                      <span class="sr-only">Cargando...</span>
-                    </button>
-                  </div>
-                  <input type="hidden" name="anticsrf" value="true">
-                </form>
-
-                <p class="form-privacy-note">100% gratuito · Podés desuscribirte cuando quieras.</p>
-              </div>
-
-              <div class="ml-form-successBody row-success" style="display: none">
-                <div class="ml-form-successContent">
-                  <h4>¡Ya está en camino!</h4>
-                  <p>Chequeá tu bandeja de entrada (y por las dudas la pestaña de promociones) para acceder a la masterclass y al workbook.</p>
-                  <p style="margin-top: 12px;">Con amor,<br><strong>Fe.</strong></p>
-                </div>
-              </div>
-
-            </div>
-          </div>
+      <div class="hero-photo">
+        <img src="foto-hero.jpg" alt="Fe Lacuadra · Liveclass La Firma The Method">
+        <div class="hero-photo-badge">
+          ★ Clase en vivo con Fe Lacuadra · +7 años creando marcas que venden
         </div>
       </div>
     </div>
-  </main>
+  </div>
 
-  <!-- Mini Bio de Fe -->
-  <section class="author-strip">
-    <div class="author-inner">
-      <img src="foto-sobre-mi.jpg" alt="Fe Lacuadra">
-      <div>
-        <h2>Dictada por <em>Fe Lacuadra</em></h2>
-        <p>
-          Consultora estratégica y creativa de marca personal y columnista. Acompaño a mujeres emprendedoras y multifacéticas a desarrollar marcas con profundidad estética, voz propia y dirección comercial.
+  <!-- CINTA CONTINUA -->
+  <div class="ticker-ribbon" aria-hidden="true">
+    <div class="ticker-track">
+      <span class="ticker-item">Martes 22 de Diciembre · <em>18:00 hs</em></span>
+      <span class="ticker-sep">★</span>
+      <span class="ticker-item">𝑳𝒂 𝑭𝒊𝒓𝒎𝒂 𝑻𝒉𝒆 𝑴𝒆𝒕𝒉𝒐𝒅</span>
+      <span class="ticker-sep">★</span>
+      <span class="ticker-item">Ventas reales en <em>orgánico</em></span>
+      <span class="ticker-sep">★</span>
+      <span class="ticker-item">Acceso gratuito vía WhatsApp</span>
+      <span class="ticker-sep">★</span>
+    </div>
+    <div class="ticker-track">
+      <span class="ticker-item">Martes 22 de Diciembre · <em>18:00 hs</em></span>
+      <span class="ticker-sep">★</span>
+      <span class="ticker-item">𝑳𝒂 𝑭𝒊𝒓𝒎𝒂 𝑻𝒉𝒆 𝑴𝒆𝒕𝒉𝒐𝒅</span>
+      <span class="ticker-sep">★</span>
+      <span class="ticker-item">Ventas reales en <em>orgánico</em></span>
+      <span class="ticker-sep">★</span>
+      <span class="ticker-item">Acceso gratuito vía WhatsApp</span>
+      <span class="ticker-sep">★</span>
+    </div>
+  </div>
+
+  <!-- ENFOQUE DE RESULTADOS: QUÉ VAS A LOGRAR AL SALIR DE LA CLASE -->
+  <section class="bg-marron">
+    <div class="container">
+      <div class="reveal" style="max-width: 780px;">
+        <span class="kicker">Enfoque en resultados reales</span>
+        <h2>Lo que cambia en tu negocio cuando aplicás <em>La Firma The Method</em></h2>
+        <p class="lead">
+          No venís a anotar teoría suelta. Venís a entender exactamente por qué hoy te cuesta cerrar clientes en orgánico y qué piezas tenés que conectar para que tus contenidos generen consultas y ventas.
         </p>
+      </div>
+
+      <div class="results-grid">
+        <div class="result-card reveal">
+          <span class="result-tag">Resultado 01 · Posicionamiento</span>
+          <h3>De ser una opción más a volverte referente</h3>
+          <p>Vas a bajar tu <strong>personalidad y concepto</strong> para que quienes entren a tu perfil entiendan al instante qué te hace única y por qué elegir tus servicios.</p>
+        </div>
+
+        <div class="result-card reveal">
+          <span class="result-tag">Resultado 02 · Contenidos</span>
+          <h3>Publicaciones con hilo conductor que convierten</h3>
+          <p>Vas a dejar de publicar por cumplir: vas a saber cómo unir tu <strong>atmósfera y casa creativa</strong> para generar confianza antes de que te pidan presupuesto.</p>
+        </div>
+
+        <div class="result-card reveal">
+          <span class="result-tag">Resultado 03 · Ventas</span>
+          <h3>Un camino claro hacia tus servicios</h3>
+          <p>Vas a ver cómo ordenar tu <strong>oferta y camino de compra</strong> en orgánico para transformar seguidores silenciosos en clientes que agendan y compran.</p>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 48px;" class="reveal">
+        <a href="https://chat.whatsapp.com/EaREV5osWoq6ibkRXaUJSr?s=cl&p=i&iam=2" target="_blank" rel="noopener" class="btn">
+          Reservar mi lugar gratis <span class="arrow">→</span>
+        </a>
       </div>
     </div>
   </section>
 
-  <footer>
-    <p>© 2026 Fe Lacuadra · Todos los derechos reservados</p>
+  <!-- TEMARIO DE LA LIVECLASS -->
+  <section class="bg-rosa">
+    <div class="container">
+      <div class="reveal" style="max-width: 780px;">
+        <span class="kicker">Hoja de ruta · 22 de Diciembre</span>
+        <h2>Esto es lo que vamos a ver <em>en vivo</em></h2>
+        <p class="lead">
+          Un recorrido práctico por los pilares de <strong>La Firma The Method</strong> aplicado a la venta de servicios en orgánico:
+        </p>
+      </div>
+
+      <div class="agenda-list">
+        <div class="agenda-item reveal">
+          <div class="agenda-num">Parte 01</div>
+          <div class="agenda-content">
+            <h3>Por qué hoy tenés engagement pero no consultas</h3>
+            <p>El punto ciego que frena la conversión en marcas de servicios y cómo construir influencia real sin necesitar miles de seguidores ni fórmulas genéricas.</p>
+          </div>
+        </div>
+
+        <div class="agenda-item reveal">
+          <div class="agenda-num">Parte 02</div>
+          <div class="agenda-content">
+            <h3>Los pilares de La Firma The Method</h3>
+            <p>Cómo articular <strong>Personalidad, Concepto, Atmósfera, Casa Creativa e Hilo Conductor</strong> para que cada pieza que subas respalde el valor de tu trabajo.</p>
+          </div>
+        </div>
+
+        <div class="agenda-item reveal">
+          <div class="agenda-num">Parte 03</div>
+          <div class="agenda-content">
+            <h3>De contenido orgánico a oferta vendida</h3>
+            <p>Cómo presentar tus servicios y trazar un camino de compra natural para cerrar ventas con continuidad y flujo de caja en tu negocio.</p>
+          </div>
+        </div>
+
+        <div class="agenda-item reveal">
+          <div class="agenda-num">Parte 04</div>
+          <div class="agenda-content">
+            <h3>Espacio en vivo + Próximo paso para implementarlo</h3>
+            <p>Abro preguntas en vivo y te cuento cómo podés trabajar conmigo 1:1 para bajar toda esta metodología a tu marca en 5 semanas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PARA QUIÉN ES ESTA CLASE -->
+  <section>
+    <div class="container">
+      <div class="two-cols">
+        <div class="reveal">
+          <span class="kicker">¿Esta Liveclass es para vos?</span>
+          <h2>Reservá tu lugar si ofrecés servicios y...</h2>
+          <p class="lead" style="margin-top: 16px;">
+            Esta clase está pensada para creadoras y emprendedoras de servicios que ya tienen talento y entrega, pero quieren que su marca empiece a facturar con coherencia.
+          </p>
+          <div style="margin-top: 28px;">
+            <a href="https://chat.whatsapp.com/EaREV5osWoq6ibkRXaUJSr?s=cl&p=i&iam=2" target="_blank" rel="noopener" class="btn">
+              Sí, quiero estar en vivo <span class="arrow">→</span>
+            </a>
+          </div>
+        </div>
+
+        <ul class="star-list reveal">
+          <li>Sentís que sabés muchísimo de tu rubro, pero tu comunicación actual no refleja el nivel real de tus servicios.</li>
+          <li>Creás contenido orgánico con esfuerzo, recibís buenos comentarios, pero te cuesta convertir esa atención en clientes pagos.</li>
+          <li>Querés construir una marca con firma propia, dirección creativa y estrategia clara en lugar de copiar tendencias que no van con vos.</li>
+          <li>Buscás un sistema probado para atraer a las personas correctas y vender tus servicios con calma y previsibilidad.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRUEBA SOCIAL / RESULTADOS REALES -->
+  <section class="bg-oliva">
+    <div class="container">
+      <div class="reveal">
+        <span class="kicker" style="color: var(--marron); border-bottom: 1.5px solid var(--marron); padding-bottom: 3px;">Resultados comprobados</span>
+        <h2>Lo que logran quienes trabajan con <em>mi método</em></h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <article class="testimonial-card solido-marron reveal">
+          <div>
+            <span class="result-pill">★ Agotó todos los cupos de su lanzamiento</span>
+            <p class="testimonial-text">
+              «¡El cambio fue brutal! Pasé de no saber cómo vender mi propuesta a agotar todos los cupos en el primer lanzamiento que armamos. La gente me escribe diciendo lo increíble que se ve todo. Tener tu guía me da una paz gigante.»
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Pilar García</span>
+            <span class="testimonial-origin">Argentina</span>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal">
+          <div>
+            <span class="result-pill">★ Agendó clases sin publicar todos los días</span>
+            <p class="testimonial-text">
+              «Ya no siento estrés y ansiedad al crear contenido, ni tampoco necesidad de subir de forma diaria sin sentido… los días que estuve desaparecida me agendaron clases.»
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Alejandra Araujo</span>
+            <span class="testimonial-origin">Panamá</span>
+          </div>
+        </article>
+
+        <article class="testimonial-card solido-azul reveal">
+          <div>
+            <span class="result-pill">★ Claridad de marca y confianza</span>
+            <p class="testimonial-text">
+              «Gracias por acompañarme en uno de los procesos más bonitos de mi vida. Ha sido liberador, con muchos “ahá moments”. Tu delicadeza y profesionalidad ha sido una caricia para mi alma emprendedora.»
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Bárbara Gutierrez Rodriguez</span>
+            <span class="testimonial-origin">España</span>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal">
+          <div>
+            <span class="result-pill">★ Voz propia y negocio en expansión</span>
+            <p class="testimonial-text">
+              «Agradecida por acompañarme hace más de 2 años en espacios que no solo impulsan tu negocio, sino que también nutren la creatividad. Gracias por ayudarme a encontrar mi propia voz y mi manera de liderar desde la autenticidad.»
+            </p>
+          </div>
+          <div class="testimonial-author">
+            <span class="testimonial-name">Valentina Vásquez</span>
+            <span class="testimonial-origin">Chile</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE FE -->
+  <section>
+    <div class="container">
+      <div class="about-grid">
+        <div class="reveal">
+          <img src="foto-sobre-mi.jpg" alt="Fe Lacuadra · Fundadora de FeLa & Co.">
+        </div>
+        <div class="reveal">
+          <span class="kicker">Tu anfitriona</span>
+          <h2>Soy Fe Lacuadra, estratega de marca y <em>fundadora de FeLa &amp; Co.</em></h2>
+          <p class="lead" style="margin-top: 16px;">
+            Hace más de 7 años ayudo a emprendedoras y marcas de servicios a transformar su presencia digital en un activo que atrae, diferencia y vende en orgánico.
+          </p>
+          <p style="margin-top: 16px; font-size: 16px; line-height: 1.68;">
+            Creé <strong>La Firma The Method</strong> después de comprobar una y otra vez que vender servicios no se trata de hacer ruido, sino de conectar estrategia, dirección creativa y una oferta clara dentro de una casa creativa con identidad propia.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CIERRE DE REGISTRO -->
+  <section class="bg-fucsia">
+    <div class="container">
+      <div class="register-card reveal">
+        <span class="kicker">Último paso · Acceso 100% gratuito</span>
+        <h2>Nos vemos en vivo el <em>22 de Diciembre</em></h2>
+        <p class="lead" style="max-width: 620px; margin: 0 auto;">
+          Sumate ahora al grupo exclusivo de WhatsApp para recibir el recordatorio y el enlace directo de entrada a la sala online.
+        </p>
+
+        <div class="register-details">
+          <span class="register-chip">★ Martes 22 de Diciembre</span>
+          <span class="register-chip">★ 18:00 hs</span>
+          <span class="register-chip">★ Modalidad Online en vivo</span>
+        </div>
+
+        <a href="https://chat.whatsapp.com/EaREV5osWoq6ibkRXaUJSr?s=cl&p=i&iam=2" target="_blank" rel="noopener" class="btn">
+          Entrar al grupo de WhatsApp ahora <span class="arrow">→</span>
+        </a>
+
+        <div class="steps-mini">
+          <div class="step-mini-item">
+            <strong>01. Hacé clic arriba</strong>
+            <span>Ingresás directo al grupo privado de la Liveclass en WhatsApp.</span>
+          </div>
+          <div class="step-mini-item">
+            <strong>02. Agendá la fecha</strong>
+            <span>Bloqueá el 22 de Diciembre a las 18:00 hs para estar en vivo.</span>
+          </div>
+          <div class="step-mini-item">
+            <strong>03. Recibí el link</strong>
+            <span>Te comparto por ahí el acceso a la sala y el material de la clase.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <a href="https://felacuadra.com" class="footer-logo">Fe <em>Lacuadra</em></a>
+    <p class="footer-copy">© 2026 Fe Lacuadra · Todos los derechos reservados.</p>
+    <a href="https://felacuadra.com" class="fela-credit-pill">
+      <span>Desarrollado con</span>
+      <span class="fela-credit-heart" aria-hidden="true">♥</span>
+      <span>por</span>
+      <span class="fela-credit-brand">FeLa &amp; Co.</span>
+    </a>
   </footer>
 
-  <!-- Scripts oficiales de MailerLite -->
   <script>
-    function ml_webform_success_47739544() {
-      var $ = ml_jQuery || jQuery;
-      $('.ml-subscribe-form-47739544 .row-success').show();
-      $('.ml-subscribe-form-47739544 .row-form').hide();
-    }
+    document.addEventListener("DOMContentLoaded", function () {
+      const revealEls = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.12 }
+        );
+        revealEls.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        revealEls.forEach(function (el) {
+          el.classList.add("is-visible");
+        });
+      }
+    });
   </script>
-  <script src="https://groot.mailerlite.com/js/w/webforms.min.js?v83147fa8ce2d95cb73ece7f28b469519" type="text/javascript"></script>
-  <script>
-    fetch("https://assets.mailerlite.com/jsonp/2744329/forms/202598980680418748/takel")
-  </script>
-
 </body>
 </html>
