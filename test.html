@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guía Interactiva · Reflejar tu Firma y Multiplicar Ventas · Fe Lacuadra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --magenta: #BA4D99;
+    --rosa-claro: #FFE4F7;
+    --crema: #FAF5ED;
+    --marron: #54301C;
+    --azul: #88ADC8;
+    --oliva: #B5B954;
+    --serif: 'Instrument Serif', Georgia, serif;
+    --sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--crema);
+    color: var(--marron);
+    font-family: var(--sans);
+    line-height: 1.62;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  .container {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* Header */
+  header.topbar {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 26px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(84, 48, 28, 0.14);
+  }
+
+  .logo {
+    font-family: var(--serif);
+    font-size: 30px;
+    color: var(--marron);
+    text-decoration: none;
+  }
+
+  .logo em {
+    color: var(--magenta);
+    font-style: italic;
+  }
+
+  .top-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: var(--rosa-claro);
+    border: 1px solid var(--marron);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+  }
+
+  /* Hero */
+  .hero {
+    padding: 64px 0 56px;
+    text-align: center;
+  }
+
+  .kicker {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--magenta);
+    margin-bottom: 16px;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--serif);
+    font-weight: normal;
+    line-height: 1.06;
+  }
+
+  h1 {
+    font-size: clamp(42px, 5.6vw, 68px);
+    margin-bottom: 20px;
+  }
+
+  h2 {
+    font-size: clamp(34px, 4.4vw, 50px);
+    margin-bottom: 18px;
+  }
+
+  h1 em, h2 em, h3 em {
+    color: var(--magenta);
+    font-style: italic;
+  }
+
+  .lead {
+    font-size: clamp(17.5px, 1.5vw, 20px);
+    max-width: 680px;
+    margin: 0 auto 30px;
+    opacity: 0.92;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: var(--magenta);
+    color: var(--crema);
+    text-decoration: none;
+    padding: 17px 34px;
+    border-radius: 999px;
+    font-family: var(--sans);
+    font-size: 13.5px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.25s ease, background-color 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .btn:hover {
+    background-color: var(--marron);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(84, 48, 28, 0.16);
+  }
+
+  /* Bloque Editorial */
+  .editorial-card {
+    background-color: #FFFFFF;
+    border: 1.5px solid var(--marron);
+    border-radius: 22px;
+    padding: 44px 40px;
+    box-shadow: 10px 10px 0px var(--marron);
+    margin-bottom: 56px;
+  }
+
+  .editorial-quote {
+    background-color: var(--rosa-claro);
+    border-left: 3px solid var(--magenta);
+    padding: 18px 22px;
+    border-radius: 0 12px 12px 0;
+    font-family: var(--serif);
+    font-size: clamp(23px, 2.2vw, 29px);
+    line-height: 1.25;
+    margin: 24px 0;
+  }
+
+  .pillars-mini {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 28px;
+  }
+
+  .pillar-box {
+    background-color: var(--crema);
+    border: 1.5px solid var(--marron);
+    border-radius: 16px;
+    padding: 24px 20px;
+  }
+
+  .pillar-box span {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 22px;
+    color: var(--magenta);
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .pillar-box h3 {
+    font-size: 26px;
+    margin-bottom: 8px;
+  }
+
+  .pillar-box p {
+    font-size: 14.5px;
+    line-height: 1.55;
+    opacity: 0.9;
+  }
+
+  /* Auditoría Interactiva */
+  .audit-section {
+    background-color: var(--rosa-claro);
+    border: 1.5px solid var(--marron);
+    border-radius: 24px;
+    padding: 48px 40px;
+    box-shadow: 12px 12px 0px var(--magenta);
+    margin-bottom: 64px;
+  }
+
+  .question-block {
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(84, 48, 28, 0.16);
+  }
+
+  .question-title {
+    font-family: var(--serif);
+    font-size: 27px;
+    margin-bottom: 14px;
+  }
+
+  .options-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .option-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background-color: var(--crema);
+    border: 1.5px solid rgba(84, 48, 28, 0.25);
+    border-radius: 12px;
+    padding: 14px 16px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.15s ease;
+  }
+
+  .option-label:hover {
+    border-color: var(--magenta);
+    background-color: #FFFFFF;
+    transform: translateX(3px);
+  }
+
+  .option-label input[type="radio"] {
+    margin-top: 4px;
+    accent-color: var(--magenta);
+    transform: scale(1.15);
+  }
+
+  .result-box {
+    display: none;
+    margin-top: 34px;
+    background-color: var(--marron);
+    color: var(--crema);
+    border-radius: 20px;
+    padding: 38px 34px;
+    border: 2px solid var(--marron);
+    animation: fadeIn 0.45s ease both;
+  }
+
+  .result-box.visible {
+    display: block;
+  }
+
+  .result-badge {
+    display: inline-block;
+    background-color: var(--oliva);
+    color: var(--marron);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin-bottom: 14px;
+  }
+
+  .result-box h3 {
+    font-size: clamp(30px, 3.2vw, 40px);
+    color: var(--rosa-claro);
+    margin-bottom: 14px;
+  }
+
+  .result-box p {
+    font-size: 16px;
+    line-height: 1.65;
+    margin-bottom: 16px;
+    opacity: 0.95;
+  }
+
+  .result-action-card {
+    background-color: rgba(250, 245, 237, 0.08);
+    border: 1px solid rgba(250, 245, 237, 0.25);
+    border-radius: 14px;
+    padding: 20px 22px;
+    margin: 22px 0 26px;
+  }
+
+  .result-action-card strong {
+    color: var(--oliva);
+    display: block;
+    font-size: 13px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+
+  /* Puente a Liveclass */
+  .liveclass-banner {
+    background-color: var(--oliva);
+    color: var(--marron);
+    border: 2px solid var(--marron);
+    border-radius: 24px;
+    padding: 46px 40px;
+    text-align: center;
+    box-shadow: 12px 12px 0px var(--marron);
+    margin-bottom: 64px;
+  }
+
+  .live-date-pill {
+    display: inline-block;
+    background-color: var(--marron);
+    color: var(--rosa-claro);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    padding: 8px 18px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+
+  .liveclass-banner h2 {
+    margin-bottom: 14px;
+  }
+
+  .liveclass-banner h2 em {
+    color: var(--marron);
+    text-decoration: underline;
+    text-decoration-color: var(--magenta);
+    text-underline-offset: 6px;
+  }
+
+  .liveclass-banner p {
+    max-width: 640px;
+    margin: 0 auto 26px;
+    font-size: 16.5px;
+  }
+
+  .liveclass-banner .btn {
+    background-color: var(--marron);
+    color: var(--crema);
+  }
+
+  .liveclass-banner .btn:hover {
+    background-color: var(--magenta);
+  }
+
+  footer {
+    text-align: center;
+    padding: 32px 24px 48px;
+    font-size: 13.5px;
+    opacity: 0.78;
+    border-top: 1px solid rgba(84, 48, 28, 0.14);
+  }
+
+  footer a {
+    color: var(--magenta);
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @media (max-width: 760px) {
+    .pillars-mini { grid-template-columns: 1fr; }
+    .editorial-card, .audit-section, .liveclass-banner { padding: 32px 22px; }
+    .top-pill { display: none; }
+  }
+</style>
+</head>
+<body>
+
+  <header class="topbar">
+    <a href="https://felacuadra.com" class="logo">Fe <em>Lacuadra</em></a>
+    <span class="top-pill">★ Recurso Exclusivo · Edición Diciembre</span>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero">
+      <span class="kicker">Guía + Auditoría de Marca · Fe Lacuadra</span>
+      <h1>Cómo reflejar tu <em>propia firma</em> y cobrar lo que vale tu servicio</h1>
+      <p class="lead">
+        Una lectura estratégica para dejar de replicar moldes ajenos, elevar tu posicionamiento a un espacio premium y multiplicar tus ventas en orgánico con agenda libre.
+      </p>
+      <a href="#auditoria" class="btn">Hacer mi lectura en 2 minutos →</a>
+    </section>
+
+    <!-- MANIFIESTO BREVE -->
+    <section class="editorial-card">
+      <span class="kicker">El cambio de mirada</span>
+      <h2>El talento ya lo tenés. Lo que multiplica tus ventas es <em>cómo se percibe tu firma</em></h2>
+      <p>
+        Cuando ya tenés experiencia, sabés acompañar procesos y entregás resultados reales, el salto económico no viene de trabajar más horas ni de publicar por obligación todos los días. Viene de alinear tu marca con el nivel real de lo que ofrecés.
+      </p>
+      <div class="editorial-quote">
+        «Parecer desocupada y heredera no es suerte: es tener una firma reconocible, servicios high ticket bien estructurados y contenido orgánico que trabaja como activo.»
+      </div>
+      <div class="pillars-mini">
+        <div class="pillar-box">
+          <span>01 · Influencia</span>
+          <h3>Criterio propio</h3>
+          <p>Que quienes llegan a tu perfil confíen en tu mirada antes de preguntarte el precio.</p>
+        </div>
+        <div class="pillar-box">
+          <span>02 · Firma</span>
+          <h3>Sello inconfundible</h3>
+          <p>Comunicar con buen gusto y naturalidad, sin actuar en cámara ni copiar a tus colegas.</p>
+        </div>
+        <div class="pillar-box">
+          <span>03 · High Ticket</span>
+          <h3>Valor reflejado</h3>
+          <p>Propuestas claras y deseo genuino para cobrar acorde a tu talento y liberar tu agenda.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- AUDITORÍA INTERACTIVA -->
+    <section id="auditoria" class="audit-section">
+      <span class="kicker">Paso 01 · Tu diagnóstico de firma</span>
+      <h2>¿Dónde está hoy el mayor potencial de <em>expansión</em> de tu marca?</h2>
+      <p>Elegí la opción que más resuene con tu momento actual para descubrir tu foco de crecimiento inmediato:</p>
+
+      <form id="auditForm">
+        <div class="question-block">
+          <div class="question-title">1. Cuando pensás en tus precios y tu propuesta actual:</div>
+          <div class="options-grid">
+            <label class="option-label">
+              <input type="radio" name="q1" value="firma" required>
+              <span>Sé que mi trabajo vale mucho más, pero siento que mi comunicación todavía no refleja ese nivel premium.</span>
+            </label>
+            <label class="option-label">
+              <input type="radio" name="q1" value="influencia">
+              <span>Tengo buenos servicios, pero me cuesta mostrarme con soltura sin sentir rigidez o miedo al qué dirán.</span>
+            </label>
+            <label class="option-label">
+              <input type="radio" name="q1" value="highticket">
+              <span>Vendo, pero siento que entrego demasiado tiempo y energía para lo que hoy me queda libre en agenda.</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <div class="question-title">2. Al momento de crear contenido orgánico para atraer clientes:</div>
+          <div class="options-grid">
+            <label class="option-label">
+              <input type="radio" name="q2" value="firma" required>
+              <span>Termino mirando qué hacen otras en mi rubro y siento que mi voz se diluye entre tantas cuentas parecidas.</span>
+            </label>
+            <label class="option-label">
+              <input type="radio" name="q2" value="influencia">
+              <span>Evito vender directo o hablar de mis logros por temor a sonar exagerada o caer en lo típico.</span>
+            </label>
+            <label class="option-label">
+              <input type="radio" name="q2" value="highticket">
+              <span>Publico cosas sueltas sin un hilo claro que conduzca naturalmente a una conversación de compra high ticket.</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="question-block">
+          <div class="question-title">3. ¿Cuál es el deseo que más te mueve para los próximos meses?</div>
+          <div class="options-grid">
+            <label class="option-label">
+              <input type="radio" name="q3" value="firma" required>
+              <span>Apropiarme de mi mensaje, encontrar mi formato ideal y que mi creatividad vuelva a fluir con placer.</span>
+            </label>
+            <label class="option-label">
+              <input type="radio" name="q3" value="influencia">
+              <span>Construir influencia real para que mis clientas ideales lleguen listas y seguras de elegirme.</span>
+            </label>
+            <label class="option-label">
+              <input type="radio" name="q3" value="highticket">
+              <span>Multiplicar mis ventas high ticket en orgánico para tener agenda libre y decirle que sí a lo que deseo.</span>
+            </label>
+          </div>
+        </div>
+
+        <div style="margin-top: 28px;">
+          <button type="submit" class="btn" style="width: 100%;">Ver mi lectura estratégica →</button>
+        </div>
+      </form>
+
+      <div id="resultBox" class="result-box">
+        <span class="result-badge" id="resultBadge">Tu enfoque prioritario</span>
+        <h3 id="resultTitle"></h3>
+        <p id="resultDesc"></p>
+        <div class="result-action-card">
+          <strong>Tu próximo movimiento esta semana</strong>
+          <span id="resultStep"></span>
+        </div>
+        <a href="TU_LINK_GRUPO_WHATSAPP" target="_blank" rel="noopener" class="btn" style="background-color: var(--oliva); color: var(--marron); width: 100%;">
+          Entrar al grupo de WhatsApp para la Liveclass del 22/12 →
+        </a>
+      </div>
+    </section>
+
+    <!-- INVITACIÓN DIRECTA A LA LIVECLASS -->
+    <section class="liveclass-banner">
+      <span class="live-date-pill">★ Liveclass Gratuita · Martes 22 de Diciembre</span>
+      <h2>El paso a paso completo para construir tu <em>firma</em> y multiplicar ventas en orgánico</h2>
+      <p>
+        En esta clase en vivo te muestro cómo unir <strong>influencia, firma y servicios high ticket</strong> para dejar de replicar moldes, elevar el valor percibido de tu marca y vender con libertad de agenda.
+      </p>
+      <a href="TU_LINK_GRUPO_WHATSAPP" target="_blank" rel="noopener" class="btn">
+        Unirme al grupo de WhatsApp de la clase →
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 <a href="https://felacuadra.com">Fe Lacuadra</a> · Lic. en Comunicación Social &amp; Consultora de Marca · @felacuadra</p>
+  </footer>
+
+  <script>
+    const resultsData = {
+      firma: {
+        badge: "Enfoque 01 · Expansión de Firma Propia",
+        title: "Tu salto está en apropiarte de tu sello y dejar de diluir tu voz",
+        desc: "Ya tenés el criterio y la experiencia, pero al mirar afuera terminás suavizando tu mirada para encajar. Cuando definís tu propia firma y tu formato natural de expresión, tu marca se vuelve inconfundible y el precio deja de discutirse.",
+        step: "Elegí un tema central de tu metodología y contalo esta semana desde tu propia postura, sin pedir permiso ni copiar estructuras ajenas. En la Liveclass del 22 de diciembre vamos a bajar juntas cómo convertir eso en tu identidad comercial."
+      },
+      influencia: {
+        badge: "Enfoque 02 · Influencia Real y Soltura",
+        title: "Tu salto está en liderar desde tu criterio sin actuar un personaje",
+        desc: "La rigidez aparece cuando intentás comunicarte como crees que 'deberías' hacerlo. La influencia real no exige volumen ni exageración: nace cuando hablás con calma, buen gusto y seguridad sobre la transformación que generás.",
+        step: "Probá comunicar esta semana en el formato donde te sientas más cómoda (texto editorial, carrusel o audio/historia cercana) mostrando tu mirada real. En la Liveclass del 22 de diciembre te muestro cómo convertir esa cercanía en confianza de compra."
+      },
+      highticket: {
+        badge: "Enfoque 03 · Estructura High Ticket y Libertad",
+        title: "Tu salto está en convertir tu contenido en activos que vendan high ticket",
+        desc: "Ya sabés entregar resultados, pero tu sistema actual te exige demasiada presencia operativa. Al ordenar tu oferta high ticket y conectar tus piezas orgánicas con un camino de compra claro, multiplicás ingresos mientras liberás tu agenda.",
+        step: "Revisá que cada pieza que publiques esta semana apunte a elevar el deseo por tu transformación principal, no solo a educar gratis. En la Liveclass del 22 de diciembre vemos la arquitectura completa para multiplicar ventas en orgánico."
+      }
+    };
+
+    document.getElementById("auditForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const answers = [
+        document.querySelector('input[name="q1"]:checked').value,
+        document.querySelector('input[name="q2"]:checked').value,
+        document.querySelector('input[name="q3"]:checked').value
+      ];
+
+      const counts = { firma: 0, influencia: 0, highticket: 0 };
+      answers.forEach(a => counts[a]++);
+
+      let winner = "firma";
+      if (counts.influencia > counts[winner]) winner = "influencia";
+      if (counts.highticket > counts[winner]) winner = "highticket";
+
+      const data = resultsData[winner];
+      document.getElementById("resultBadge").textContent = data.badge;
+      document.getElementById("resultTitle").textContent = data.title;
+      document.getElementById("resultDesc").textContent = data.desc;
+      document.getElementById("resultStep").textContent = data.step;
+
+      const box = document.getElementById("resultBox");
+      box.classList.add("visible");
+      box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+  </script>
+</body>
+</html>
