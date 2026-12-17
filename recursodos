@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recurso 02 · Las 5 características de las mujeres que ganan mucho dinero · Fe Lacuadra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --magenta: #BA4D99;
+    --rosa-claro: #FFE4F7;
+    --crema: #FAF5ED;
+    --marron: #54301C;
+    --azul: #88ADC8;
+    --oliva: #B5B954;
+    --serif: 'Instrument Serif', Georgia, serif;
+    --sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--crema);
+    color: var(--marron);
+    font-family: var(--sans);
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  /* Navegación minimal */
+  header.nav {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 26px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(84, 48, 28, 0.14);
+  }
+
+  .logo {
+    font-family: var(--serif);
+    font-size: 30px;
+    color: var(--marron);
+    text-decoration: none;
+    letter-spacing: -0.3px;
+  }
+
+  .logo em {
+    color: var(--magenta);
+    font-style: italic;
+  }
+
+  .nav-tag {
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    background-color: var(--rosa-claro);
+    color: var(--marron);
+    border: 1px solid rgba(84, 48, 28, 0.25);
+    padding: 7px 16px;
+    border-radius: 999px;
+  }
+
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* HERO */
+  .hero {
+    padding: 64px 0 48px;
+    text-align: center;
+  }
+
+  .kicker {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--magenta);
+    margin-bottom: 14px;
+  }
+
+  h1 {
+    font-family: var(--serif);
+    font-weight: normal;
+    font-size: clamp(42px, 6vw, 68px);
+    line-height: 1.03;
+    max-width: 780px;
+    margin: 0 auto 20px;
+  }
+
+  h1 em {
+    color: var(--magenta);
+    font-style: italic;
+  }
+
+  .hero-lead {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto;
+    opacity: 0.88;
+  }
+
+  /* LISTA DE CARACTERÍSTICAS */
+  .traits-section {
+    padding: 16px 0 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .trait-card {
+    background-color: #FFFFFF;
+    border: 1.5px solid var(--marron);
+    border-radius: 20px;
+    padding: 36px 38px;
+    box-shadow: 8px 8px 0px var(--marron);
+    transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .trait-card:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 12px 12px 0px var(--magenta);
+  }
+
+  .trait-card.accent-rosa {
+    background-color: var(--rosa-claro);
+  }
+
+  .trait-card.accent-marron {
+    background-color: var(--marron);
+    color: var(--crema);
+    box-shadow: 8px 8px 0px var(--oliva);
+  }
+
+  .trait-card.accent-marron:hover {
+    box-shadow: 12px 12px 0px var(--magenta);
+  }
+
+  .trait-header {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid rgba(84, 48, 28, 0.16);
+    padding-bottom: 14px;
+  }
+
+  .trait-card.accent-marron .trait-header {
+    border-bottom-color: rgba(250, 245, 237, 0.22);
+  }
+
+  .trait-num {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 36px;
+    color: var(--magenta);
+    line-height: 1;
+    flex-shrink: 0;
+  }
+
+  .trait-card.accent-marron .trait-num {
+    color: var(--oliva);
+  }
+
+  .trait-title {
+    font-family: var(--serif);
+    font-weight: normal;
+    font-size: clamp(28px, 3.6vw, 38px);
+    line-height: 1.08;
+  }
+
+  .trait-body {
+    font-size: 16.5px;
+    line-height: 1.72;
+    opacity: 0.94;
+  }
+
+  .trait-tilde {
+    color: var(--magenta);
+    font-weight: 700;
+    margin-right: 4px;
+  }
+
+  .trait-card.accent-marron .trait-tilde {
+    color: var(--oliva);
+  }
+
+  /* CTA FINAL */
+  .cta-box {
+    background-color: var(--oliva);
+    color: var(--marron);
+    border: 1.5px solid var(--marron);
+    border-radius: 22px;
+    padding: 48px 36px;
+    text-align: center;
+    margin-bottom: 72px;
+    box-shadow: 10px 10px 0px var(--marron);
+  }
+
+  .cta-box .kicker {
+    color: var(--marron);
+  }
+
+  .cta-box h2 {
+    font-family: var(--serif);
+    font-weight: normal;
+    font-size: clamp(32px, 4.4vw, 48px);
+    line-height: 1.08;
+    margin-bottom: 14px;
+  }
+
+  .cta-box h2 em {
+    color: var(--marron);
+    text-decoration: underline;
+    text-decoration-color: var(--magenta);
+    text-underline-offset: 5px;
+    font-style: italic;
+  }
+
+  .cta-box p {
+    font-size: 16.5px;
+    max-width: 560px;
+    margin: 0 auto 28px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: var(--marron);
+    color: var(--crema);
+    text-decoration: none;
+    padding: 16px 34px;
+    border-radius: 999px;
+    font-family: var(--sans);
+    font-size: 13.5px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: background-color 0.25s ease, transform 0.25s ease;
+  }
+
+  .btn:hover {
+    background-color: var(--magenta);
+    transform: translateY(-2px);
+  }
+
+  /* FOOTER */
+  footer {
+    background-color: var(--marron);
+    color: var(--crema);
+    padding: 36px 24px;
+    text-align: center;
+    font-size: 13px;
+    border-top: 4px solid var(--magenta);
+  }
+
+  footer p {
+    opacity: 0.8;
+  }
+
+  footer .star {
+    color: var(--oliva);
+    margin: 0 6px;
+  }
+
+  @media (max-width: 680px) {
+    .trait-card {
+      padding: 28px 22px;
+      box-shadow: 6px 6px 0px var(--marron);
+    }
+    .trait-header {
+      flex-direction: column;
+      gap: 4px;
+    }
+    .cta-box {
+      padding: 36px 22px;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <!-- Navegación -->
+  <header class="nav">
+    <a href="https://felacuadra.com" class="logo">Fe <em>Lacuadra</em></a>
+    <span class="nav-tag">★ Recurso 02</span>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <span class="kicker">★ Mentalidad &amp; Dirección</span>
+      <h1>Las 5 características de las mujeres que <em>ganan mucho dinero</em></h1>
+      <p class="hero-lead">
+        Una lectura breve para volver cada vez que necesites recalibrar el foco, la postura y el criterio en tu negocio.
+      </p>
+    </section>
+
+    <!-- 5 Características -->
+    <section class="traits-section" aria-label="Las 5 características">
+
+      <!-- 01 -->
+      <article class="trait-card">
+        <div class="trait-header">
+          <span class="trait-num">01</span>
+          <h2 class="trait-title">Resiliencia</h2>
+        </div>
+        <p class="trait-body">
+          <span class="trait-tilde">~</span> Sostenerte incluso sin ver los resultados esperados. Quién sos en esos momentos determina los resultados que tendrás. En ese momento fortalecés tu personalidad, soltás miedo e inacción. Hay que pararse en el poder siempre. Todo el mundo se motiva al principio pero cuando no ven los resultados abandonan. Ahí entra la resiliencia para moverte igual.
+        </p>
+      </article>
+
+      <!-- 02 -->
+      <article class="trait-card accent-rosa">
+        <div class="trait-header">
+          <span class="trait-num">02</span>
+          <h2 class="trait-title">Crecimiento continuo</h2>
+        </div>
+        <p class="trait-body">
+          <span class="trait-tilde">~</span> Si no estás creciendo, estás estancada y eso no es bueno. Hay solo una manera de crecer y es estudiando, es poner conocimiento en tu mente. Eso ayuda a ponerte en acción… y es lo que hace la minoría. Todos los días hay que aprender algo nuevo, una hora diaria de conocimiento marca toda la diferencia… ahí no te estancás. Querés llegar más lejos, tenés que aprender cosas nuevas. Si querés que tu cuenta bancaria crezca, vos tenés que crecer.
+        </p>
+      </article>
+
+      <!-- 03 -->
+      <article class="trait-card">
+        <div class="trait-header">
+          <span class="trait-num">03</span>
+          <h2 class="trait-title">Pagar el precio de ser principiante</h2>
+        </div>
+        <p class="trait-body">
+          <span class="trait-tilde">~</span> Algo que no todo el mundo está dispuesto a hacer porque la mayoría se mueve desde el ego. Hay que saber diferenciar la experiencia profesional en tu área de la experiencia liderando en internet. Sentarte con la verdad es el primer paso para elegir cambiar tu situación. Al principio podés tener la estrategia y que no te salga como querés, aunque estés siendo acompañada. Lo bueno es que es la etapa de práctica y el trampolín directo hacia llegar a un nivel superior y tener resultados. La práctica hace a la experta. Una vez por semana es ideal que analices tus contenidos para ver las oportunidades de mejora. Eso se hace siempre. Hay una curva de aprendizaje que no todos están dispuestos a atravesar.
+        </p>
+      </article>
+
+      <!-- 04 -->
+      <article class="trait-card accent-rosa">
+        <div class="trait-header">
+          <span class="trait-num">04</span>
+          <h2 class="trait-title">No depender de aplausos ni validación</h2>
+        </div>
+        <p class="trait-body">
+          <span class="trait-tilde">~</span> Si no tenés los likes o comentarios que quisieras, no podés pensar en abandonar. Hay días difíciles, momentos desafiantes, y lo que importa es quién sos vos en esos momentos. Son lindos los comentarios y los testimonios de personas a las que hemos ayudado, es hermoso recibirlo pero no puede ser la fuerza para levantarte cada día a trabajar por tu sueño. Lo que te hace levantar es tu propósito, y se construye cada día.
+        </p>
+      </article>
+
+      <!-- 05 -->
+      <article class="trait-card accent-marron">
+        <div class="trait-header">
+          <span class="trait-num">05</span>
+          <h2 class="trait-title">Una mujer que invierte en crecer</h2>
+        </div>
+        <p class="trait-body">
+          Tu cuenta refleja tu capacidad. Si querés ser una mujer que tiene un imperio tenés que estar dispuesta a comprar los ladrillos. Esperar al momento perfecto para invertir es lo peor que podés hacer. La primera inversión que hice fue de $15k soltando todos mis ahorros. Nadie te da una garantía del retorno de inversión, vos sos la garantía, vos lo tenés que hacer funcionar. Hay que aplicar los anteriores 4 puntos para que esto funcione y puedas multiplicar tus ventas. Es la mentalidad de quien lo logra.
+        </p>
+      </article>
+
+    </section>
+
+    <!-- Cierre / CTA -->
+    <section class="cta-box">
+      <span class="kicker">★ Signature Brand, Free Life</span>
+      <h2>Nos vemos en la <em>LIVECLASS</em> del 22 de diciembre</h2>
+      <p>
+        Vamos a profundizar en cómo aplicar esta mentalidad junto a tu firma de marca para que el 2027 te encuentre multiplicando ventas en orgánico.
+      </p>
+      <a href="https://felacuadra.com" target="_blank" rel="noopener" class="btn">Conocer más sobre Fe Lacuadra →</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Fe Lacuadra <span class="star">★</span> Signature Brand, Free Life</p>
+  </footer>
+
+</body>
+</html>
